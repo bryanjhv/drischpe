@@ -73,8 +73,10 @@
 {"ruc":"20612195723","name":"CENTRO DE FORMACION SALUD VIAL S.A.C.","department":"JUNIN","province":"HUANCAYO","district":"CHILCA","address":"JR. MARISCAL CASTILLA N° 550"}
 {"ruc":"20614011956","name":"GRUPO EMPRESARIAL NUEVO HORIZONTE AML E.I.R.L.","department":"JUNIN","province":"HUANCAYO","district":"CHILCA","address":"AV. ARTERIAL N° 2761"}
 {"ruc":"20614567393","name":"ESCUELA DE CONDUCTORES INTEGRALES, EL MEJOR PILOTO 4 SOCIEDAD COMERCIAL DE RESPONSABILIDAD LIMITADA","department":"JUNIN","province":"HUANCAYO","district":"CHILCA","address":"AV. ARTERIAL N° 508"}
+{"ruc":"20615686558","name":"VIALMED PERU E.I.R.L.","department":"JUNIN","province":"HUANCAYO","district":"CHILCA","address":"JR. AREQUIPA N° 964 (INTERIOR N° 2)"}
 {"ruc":"20487286002","name":"ESCUELA DE CONDUCTORES INTEGRALES FABIAN´S S.R.L.","department":"JUNIN","province":"HUANCAYO","district":"HUANCAYO","address":"Prolongación Cuzco N° 248, 250 y 252, 1er y 2do piso"}
 {"ruc":"20600722647","name":"INSTITUTO DE FORMACION VIAL DEL PERU SOCIEDAD ANONIMA CERRADA - INFOVIAL PERU S.A.C.","department":"JUNIN","province":"HUANCAYO","district":"HUANCAYO","address":"JR. GUIDO N° 620, 1ER Y 2DO PISO"}
+{"ruc":"20615686558","name":"VIALMED PERU E.I.R.L.","department":"JUNIN","province":"HUANCAYO","district":"HUAYUCACHI","address":"JR. HUANCAYO S/N BARRIO CENTRO"}
 {"ruc":"20600722647","name":"INSTITUTO DE FORMACION VIAL DEL PERU SOCIEDAD ANONIMA CERRADA - INFOVIAL PERU S.A.C.","department":"JUNIN","province":"SATIPO","district":"SATIPO","address":"JR. AUGUSTO HILSER N° 703"}
 {"ruc":"20610733434","name":"SOLUCIONES EN TRANSITO Y TRANSPORTE EIRL","department":"JUNIN","province":"SATIPO","district":"SATIPO","address":"JR. RAYMONDI MZ.EA LT.8 AH. LOS LICENCIADOS PISO 1 Y 3"}
 {"ruc":"20482833811","name":"ESCUELA DE CONDUCTORES INTEGRALES ALLAIN PROST E.I.R.L.","department":"LA LIBERTAD","province":"ASCOPE","district":"CHOCOPE","address":"CALLE FRANCISCO BOLOGNESI MZ. 17 LOTE N° 09 (1ER Y 2DO PISO)"}
@@ -181,7 +183,6 @@
 {"ruc":"20600510666","name":"EL CONDUCTOR RESPONSABLE S.A.C.","department":"PIURA","province":"PIURA","district":"PIURA","address":"Av. Luis Antonio Eguiguren Nº 878, 1º y 2º Piso, Urb. La Tina"}
 {"ruc":"20609446863","name":"GLOBAL CAR PIURA S.A.C.","department":"PIURA","province":"PIURA","district":"PIURA","address":"CL LOS CEIBOS 320 MZ.1 LT.13 PISO 1 URB. STA ISABEL"}
 {"ruc":"20447911371","name":"ESCUELA DE CONDUCTORES SAN MARTIN DE PORRES E.I.R.L.","department":"PUNO","province":"PUNO","district":"PUNO","address":"JR. AYACUCHO N° 748, 2°, 3° PISO, BARRIO SAN ANTONIO"}
-{"ruc":"20608568604","name":"ESCUELA DE CONDUCTORES SAN MIGUEL ARCANGEL-PUNO S.A.C.","department":"PUNO","province":"PUNO","district":"PUNO","address":"JR. 4 DE NOVIEMBRE 335"}
 {"ruc":"20609757630","name":"ESCUELA DE CONDUCTORES PROFESIONALES JESUS DE NAZARET S.A.C.","department":"PUNO","province":"SAN ROMAN","district":"JULIACA","address":"JIRÓN NICOLAS DE PIÉROLA N° 834, URBANIZACIÓN TUPAC AMARU"}
 {"ruc":"20610133194","name":"ESCUELA DE CONDUCTORES INTEGRALES EL VENCEDOR E.I.R.L.","department":"PUNO","province":"SAN ROMAN","district":"JULIACA","address":"JR. MARIANO MELGAR N° 501"}
 {"ruc":"20613740954","name":"ESCUELA DE CONDUCTORES SAN MARTIN PUNO","department":"PUNO","province":"SAN ROMAN","district":"JULIACA","address":"JR. SAN MARTÍN N°831, 2DO Y 3ER PISO"}
